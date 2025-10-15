@@ -1,0 +1,191 @@
+@media only screen and (min-width:1200px) and (max-width:1400px){
+    .riet_anouncements_sec .wrapper{
+        height: 250px;
+    }
+}
+@media only screen and (min-width:1200px){
+    .admissions-form-sec{
+        width: 460px;
+    }
+}
+
+@media only screen and (min-width:1024px) and (max-width: 1200px){
+    .riet__second_strip_main ul>li a,
+    .riet_top-strip-contact ul li a{
+        font-size: 11px;
+    }
+    .riet_top-strip-naac-sec p{
+        font-size: 14px;
+    }
+    .riet_top-strip-code-sec p{
+        font-size: 16px;
+    }
+    .riet_anouncements_sec .wrapper{
+        height: 240px;
+        padding: 0 0 30px 0;
+    }
+}
+@media only screen and (min-width:1024px){
+   
+}
+@media only screen and (min-width:992px) and (max-width:1024px){
+    .riet_top-strip-code-sec p{
+        font-size: 16px;
+    }
+    .riet_top-strip-contact ul li a{
+        font-size: 10px;
+    }
+    .riet_top-strip-naac-sec p{
+        font-size:14px;
+    }
+    .riet__second_strip_main ul>li a,
+    .riet_lg-nav-menu>.riet_nav-main li a{
+        font-size: 11px;
+    }
+    .riet_anouncements_sec .wrapper{
+        height: 200px;
+        padding: 0 0 30px 0;
+    }
+}
+@media only screen and (min-width:992px){
+    
+    .events-cards-sec {
+        width: 500px;
+    }
+    .all-depatments-left-side-nav {
+        margin-right: 50px;
+    }
+    
+}
+
+/* common for all small devices up to 991 */
+@media only screen and (max-width:992px){
+    .academics-counter-card img {
+        width: 100px;
+        height: 65px;
+    }
+    .academics-counter-card h3{
+        font-size: 42px;
+    }
+    .riet-who-are-we-content-sec h2,
+    .riet-main-heading-all-sec h2
+    {
+        font-size: 34px;
+    }
+    .riet-who-are-we-content-sec p,
+    .riet-footer-copywrite-card h5
+    {
+        font-size: 24px;
+    }
+    .riet-who-are-we-content-sec h3{
+        font-size: 30px;
+    }
+    .picture-gallery-inner-main img{
+        margin-top: 25px;
+    }
+    .placements-carousel-card .placements-carousel-card-left p{
+        font-size: 14px;
+    }
+    .riet__logo-sec-main .riet-logo img{
+     width: 160px;   
+    }
+    .riet__second_strip_main{
+        display: none;
+    }
+    /* mbl devices navigation */
+    .riet_lg-nav-menu>.riet_nav-main{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .riet_dropdown_container{
+        position: unset;
+        margin-bottom: 15px;
+    }
+    .second-strip-mbl-devices{
+        display: block;
+    }
+    .riet_lg-nav-menu>.riet_nav-main>li, ul.second-strip-mbl-devices li {
+        margin-bottom: 8px;
+    }
+    .riet_anouncements_sec .wrapper{
+        height: 300px;
+        padding: 0px 0px 30px 0px;
+    }.courses-box {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .courses-animi-card{
+        width: 100%;
+    }
+}
+@media only screen and (min-width:768px) and (max-width:992px){
+    .riet_footer-copy-write-sec img {
+        width: 150px;
+    }
+    .riet-footer-copywrite-card ul{
+        display: unset;
+    }
+    .riet-footer-md-adjust{
+        display: flex;
+        align-items: flex-start;
+    }
+    .riet-admission-form-heading .rocket{
+        width: 140px;
+        height: unset;
+    }
+    .riet-admission-form-heading .admission{
+        width: 100px;
+    }
+    .form-control, select, textarea{
+        font-size: 16px;
+    }
+}
+@media only screen and (max-width:640px){
+    .riet_banner-sec{
+        display: none;
+    }
+    .riet_banner-sec_sm{
+        display: block;
+    }
+    .riet-admission-form-heading .admission {
+        width: 80px;
+    }
+    .riet-admission-form-heading .rocket{
+        width:140px;
+        height: unset;
+    }
+    .riet_who-we-are-left-logos{
+        align-items: flex-start;
+        margin-top: 25px;
+    }
+    .academics-counter-card{
+        margin-bottom: 35px;
+    }
+    .events-new-btn-sec{
+        margin-top: 40px;
+    }
+    .student-testimonal-img>img{
+        width: 225px;
+        margin-left: 15px;
+    }
+    .courses-box {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+@media only screen and (min-width:640px) and (max-width:768px){
+    .sm-adjust{
+        width: 100% !important;
+    }
+    .placements-carousel-card{
+        height: 410px;
+        padding: 25px 10px;
+    }
+}
+@media only screen and (min-width:576px) and (max-width:767px){
+   
+}
+@media only screen and (max-width:576px){
+    .riet-footer-copywrite-card ul{
+        gap: 0px;
+    }
+ 
+}
